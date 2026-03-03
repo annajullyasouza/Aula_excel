@@ -1,2 +1,4 @@
 # Aula_excel
 Este repositório é para praticar as habilidades do excel.
+Para uma escola, é preciso esses seguintes tipos de controles: Professores,  alunos e lugares. A empresa é uma organização que tem como objetivo levar o conhecimento para pessoas(alunos).
+O controle dos professores será feito por meio de um cadastro com informações pessoais, disciplina(s), carga horária e turmas que darão aula. Também haverá registro de presença e organização dos planejamentos de aula. O controle dos alunos será realizado através da matrícula, com dados pessoais e informações dos responsáveis. Será feito o registro diário de frequência, além do controle de notas e desempenho escolar ao longo do ano. Já o controle dos lugares, como salas de aula, banheiros e outros espaços, será feito por meio da identificação de cada ambiente, definição de capacidade, regras de uso e acompanhamento da limpeza e manutenção do espaço.0
